@@ -15,7 +15,10 @@ MonoBehaviour:
   RequestsData:
   - Request: "\u308D\u3046\u305D\u304F\u306B\u706B\u3092\u3064\u3051\u3066\u307B\u3057\u3044"
     Reward: 200
-  - Request: "\u6D17\u6FEF\u7269\u3092\u4E7E\u304B\u3057\u3066\u307B\u3057\u3044"
+    BackGround: {fileID: 3668895548368880702, guid: e7f5028b6e5794643a46e4dd662dbf51, type: 3}
+  - Request: "\u98A8\u5442\u3092\u6CB8\u304B\u3057\u3066\u307B\u3057\u3044"
     Reward: 120
+    BackGround: {fileID: -6878830934432451404, guid: d8754b17963a791439ffc6865bf64914, type: 3}
   - Request: "\u82B1\u306B\u6C34\u3084\u308A\u3057\u3066\u307B\u3057\u3044"
     Reward: 100
+    BackGround: {fileID: -1101300824457381908, guid: 7327b7587dedeea469d45ad3b0d99ff0, type: 3}
