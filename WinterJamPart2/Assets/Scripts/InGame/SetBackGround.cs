@@ -8,6 +8,11 @@ public class SetBackGround : MonoBehaviour
     {
         _rendere = GetComponent<SpriteRenderer>();
 
+        if (SavaRequestData.HavingData == null)
+        {
+            return;
+        }
+
         _rendere.sprite = SavaRequestData.HavingData.BackGround;
     }
 }
