@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e34fd778cd111ba4b8e5ee121430da8b, type: 3}
+  m_Name: matti
+  m_EditorClassIdentifier: Assembly-CSharp::TalkDataBase
+  TalkDatas:
+  - Client: {fileID: 8357095184268862440, guid: 99faff80e85cf7a4e91d1449af9c8f40, type: 3}
+    Talk: "\u30DE\u30C3\u30C1\u306B\u706B\u304C\u4ED8\u304B\u306A\u304F\u3066\u308D\u3046\u305D\u304F\u306B\u706B\u304C\u3064\u3051\u3089\u308C\u307E\u305B\u3093\uFF01"
+  - Client: {fileID: -6588796887137209440, guid: baacf2c351614b5469a65689d1dd9b7f, type: 3}
+    Talk: "\u3042\u306A\u305F\u306E\u9B54\u6CD5\u3067\u30DE\u30C3\u30C1\u306B\u706B\u3092\u4ED8\u3051\u3066\u304F\u3060\u3055\u3044\uFF01\uFF01"

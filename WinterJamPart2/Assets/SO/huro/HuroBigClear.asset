@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e34fd778cd111ba4b8e5ee121430da8b, type: 3}
+  m_Name: HuroBigClear
+  m_EditorClassIdentifier: Assembly-CSharp::TalkDataBase
+  TalkDatas:
+  - Client: {fileID: 519353591518902894, guid: 111bec190888b7545af6f16859d5d9f3, type: 3}
+    Talk: "\u3042\u308A\u304C\u3068\u3046\uFF01\uFF01\u3053\u308C\u3067\u304A\u98A8\u5442\u5165\u308C\u308B\u308F"
+  - Client: {fileID: -7879593710374376060, guid: 505877693691d8d4f92c814d212ebb4c, type: 3}
+    Talk: "\u304A\u793C\u306B\u591A\u304F\u5831\u916C\u3042\u3052\u308B\u306D"

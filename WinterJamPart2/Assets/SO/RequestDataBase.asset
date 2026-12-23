@@ -16,15 +16,28 @@ MonoBehaviour:
   - Request: "\u308D\u3046\u305D\u304F\u306B\u706B\u3092\u3064\u3051\u3066\u307B\u3057\u3044"
     Reward: 200
     BackGround: {fileID: 3668895548368880702, guid: e7f5028b6e5794643a46e4dd662dbf51, type: 3}
+    TalkDataBase: {fileID: 11400000, guid: 91dc5dc3c74a4ce4595197d8b170b756, type: 2}
+    BigSuccess: {fileID: 11400000, guid: 9bbad2f103d24fd47b506a912dc343c7, type: 2}
+    Success: {fileID: 11400000, guid: 6888f4be898c77b4a977954405417c93, type: 2}
+    Miss: {fileID: 11400000, guid: e082e70d4f3ba2245b51cb051d41866f, type: 2}
   - Request: "\u98A8\u5442\u3092\u6CB8\u304B\u3057\u3066\u307B\u3057\u3044"
     Reward: 120
     BackGround: {fileID: -6878830934432451404, guid: d8754b17963a791439ffc6865bf64914, type: 3}
+    TalkDataBase: {fileID: 11400000, guid: 5b96592e8d8a0ab48a8fab00aebaac60, type: 2}
+    BigSuccess: {fileID: 11400000, guid: 55f50c9bdad52f54d9d73f9351cf364e, type: 2}
+    Success: {fileID: 11400000, guid: 6ccbfe79a8db6fb47958cc86351d522f, type: 2}
+    Miss: {fileID: 11400000, guid: a77af19876298df4dbe2d7f0f14e2f1e, type: 2}
   - Request: "\u82B1\u306B\u6C34\u3084\u308A\u3057\u3066\u307B\u3057\u3044"
     Reward: 100
     BackGround: {fileID: -1101300824457381908, guid: 7327b7587dedeea469d45ad3b0d99ff0, type: 3}
-  - Request: "\u9B54\u7269\u3092\u5012\u3057\u3066\u307B\u3057\u3044\n"
-    Reward: 1000
-    BackGround: {fileID: -1579409832037973647, guid: 80daa982b2e42104599ef8654182c5af, type: 3}
+    TalkDataBase: {fileID: 11400000, guid: 91dc5dc3c74a4ce4595197d8b170b756, type: 2}
+    BigSuccess: {fileID: 0}
+    Success: {fileID: 0}
+    Miss: {fileID: 0}
   - Request: "\u85AA\u3092\u5272\u3063\u3066\u307B\u3057\u3044"
     Reward: 250
     BackGround: {fileID: 7930435214123769870, guid: 7e7e61b11895faa4faebbd33cd1a8e1b, type: 3}
+    TalkDataBase: {fileID: 11400000, guid: 91dc5dc3c74a4ce4595197d8b170b756, type: 2}
+    BigSuccess: {fileID: 0}
+    Success: {fileID: 0}
+    Miss: {fileID: 0}

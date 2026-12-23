@@ -1,6 +1,6 @@
 using DG.Tweening;
+using System;
 using UnityEngine;
-using static UnityEngine.GraphicsBuffer;
 
 public class GaugeMove : MonoBehaviour
 {
@@ -10,12 +10,12 @@ public class GaugeMove : MonoBehaviour
 
     private void Awake()
     {
-        InGameManager.StartGame += Appear;
+        InGameManager.OnStartGame += Appear;
     }
 
     private void OnDestroy()
     {
-        InGameManager.StartGame -= Appear;
+        InGameManager.OnStartGame -= Appear;
     }
 
     void Appear()
@@ -40,5 +40,6 @@ public class GaugeMove : MonoBehaviour
     void Complete()
     {
         _gauge.StartGauge();
+        InGameManager.Instance.isClick = true;
     }
 }

@@ -3,10 +3,10 @@ using UnityEngine;
 
 public class InGameManager : MonoBehaviour
 {
-    public InGameManager Instance { get; private set; }
-    public static event Action StartGame;
+    public static InGameManager Instance { get; private set; }
+    public static event Action OnStartGame;
     public static event Action FinishTalk;
-    public bool isTalk = true;
+    public bool isClick = false;
 
     private void Awake()
     {
@@ -19,8 +19,8 @@ public class InGameManager : MonoBehaviour
         Instance = this;
     }
 
-    private void Start()
+    public void StartGame()
     {
-        StartGame?.Invoke();
+        OnStartGame?.Invoke();
     }
 }

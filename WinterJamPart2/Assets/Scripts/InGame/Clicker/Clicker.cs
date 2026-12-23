@@ -12,7 +12,7 @@ public class Clicker : MonoBehaviour
 
     private void Update()
     {
-        if(Mouse.current.leftButton.isPressed && !isClick)
+        if(Mouse.current.leftButton.isPressed && InGameManager.Instance.isClick)
         {
             isClick = true;
             _gauge.StopGauge();

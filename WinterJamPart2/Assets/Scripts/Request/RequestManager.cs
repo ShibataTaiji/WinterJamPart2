@@ -20,4 +20,9 @@ public class RequestManager : MonoBehaviour
             _texts[i].SetData(data[i]);
         }
     }
+
+    public void OnReset()
+    {
+        PlayerData.OnReset();
+    }
 }

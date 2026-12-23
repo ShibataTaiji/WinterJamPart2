@@ -1,6 +1,11 @@
 public static class PlayerData
 {
-    public static int HaveMoney = -200;
+    public static int HaveMoney = -2000;
+
+    public static void OnReset()
+    {
+        HaveMoney = -2000;
+    }
 
     public static string Display()
     {

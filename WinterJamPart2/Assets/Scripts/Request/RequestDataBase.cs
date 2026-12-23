@@ -31,4 +31,8 @@ public class RequestData
 
     public int Reward;
     public Sprite BackGround;
+    public TalkDataBase TalkDataBase;
+    public TalkDataBase BigSuccess;
+    public TalkDataBase Success;
+    public TalkDataBase Miss;
 }
